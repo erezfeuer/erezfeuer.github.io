@@ -36,24 +36,17 @@ Two findings stand out:
 
 ## Drought history and tree survival
 
-Drought can damage a tree’s water-transport system and deplete the carbon available for maintenance and rebuilding, potentially leaving it more vulnerable to the next drought. But drought can also reduce its canopy, lowering water demand and potentially making it more tolerant of a subsequent drought—even compared with an otherwise identical tree that had not experienced the first event. Whether the legacy is harmful or protective depends on how these effects interact and change over time.
+When a tree meets a second drought, does the first one leave it weaker or better prepared? Drought can damage a tree's water-transport system and drain its carbon reserves, but it can also leave the tree leaner, with a smaller canopy that uses less water. I study when a past drought makes a forest more vulnerable to the next one, and when it makes it more resilient.
 
-I am using dynamical systems to study this balance in a minimal model linking carbon availability, hydraulic function, and canopy. These components respond and recover at different rates, so the interval between droughts changes the physiological state on which the next event acts. The project asks when a previous drought leaves a tree more vulnerable, when it creates a protective advantage, and how that advantage can emerge or disappear between events.
+I start with a minimal dynamical model that captures the heart of the problem: a few interacting parts of the tree, each recovering at its own pace. Its simplicity reveals the structure behind drought legacies, showing which ingredients are needed for a past drought to harm or to protect, and turns these into testable hypotheses. I then ask whether the process-based vegetation models widely used to project the future of forests can reproduce these phenomena. Each model rests on different assumptions about how trees work; by running them through a range of drought scenarios, climates and biomes, I can see which assumptions allow a forest to carry a memory of drought, and where a model's structure rules it out. Evidence that past droughts shape how forests respond to the next one is growing, and as droughts become more frequent, these legacies are likely to matter more. My aim is to understand which models can capture them, and why.
 
 ---
 
 ## Where the tree-ring record can speak for a changing climate
 
-The International Tree-Ring Data Bank is the largest archive of tree-ring records on Earth and a major resource for dendroclimatology. But its sites were assembled for many purposes, often to capture strong climate signals rather than to represent the full range of climates occupied by forests. This project quantifies how well the archive samples that multidimensional climate space, where coverage is dense or sparse, and how that coverage changes as the climate warms.
+The International Tree-Ring Data Bank is the largest archive of tree-ring records and a cornerstone for understanding how forests respond to climate. It is increasingly used to infer how tree species grow across their ranges and how they will respond to future climates. But the archive was not built for this purpose: researchers often choose trees whose growth is most limited by climate, so the records of a species may cover only part of the climates in which it actually grows.
 
-Three questions sit at its core:
-
-- Climatic representation: how well does the tree-ring network represent the climates occupied by forests globally? I compare the distribution of tree-ring sites with global forest cover in multidimensional climate space, identifying where that space is well sampled and where important gaps remain.
-
-- Space-for-time substitution: a common assumption in climate-change ecology is that spatial climate gradients can inform responses to change through time. I examine where the existing network provides suitable climatic analogs for this approach, and where that assumption becomes less well supported.
-
-- Novel climates: as climate change shifts forests toward new combinations of conditions, some may move beyond the climate space represented in the existing record. Mapping these emerging gaps shows where inference becomes more uncertain and where additional sampling could be most valuable.
-
+Species by species, I ask how well the archive covers the climate space each tree species occupies, today and as the climate changes. Tree-ring sites tend to sit in the colder part of a species' climate, but not the drier part, closer to the climate of the past than to the present, and the warmer climates that forests are now moving into are the least sampled. This shows where the tree-ring record can speak with confidence for a changing climate, where it is stretched beyond its experience, and where new samples would help most.
 
 ---
 
