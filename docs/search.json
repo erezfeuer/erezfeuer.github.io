@@ -1,5 +1,82 @@
 [
   {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I teach and assist in courses that combine environmental science, data analysis, and hands-on engineering.\nBelow are some of the classes I lead or support at the Hebrew University."
+  },
+  {
+    "objectID": "teaching.html#agrotech-lab-lecturer",
+    "href": "teaching.html#agrotech-lab-lecturer",
+    "title": "Teaching",
+    "section": "Agrotech Lab (Lecturer)",
+    "text": "Agrotech Lab (Lecturer)\nA project-based course on IoT and embedded systems in agriculture.\nAgrotech Lab guides students through designing, building, and deploying real-world sensing systems for environmental and agricultural applications.\nStudents work with microcontrollers, wireless communication, sensors, and embedded programming to create functional prototypes that solve practical field challenges.\nThe course emphasizes problem-solving, rapid prototyping, teamwork, and data-driven decision-making.\n👉 Course website"
+  },
+  {
+    "objectID": "teaching.html#time-series-analysis-teaching-assistant",
+    "href": "teaching.html#time-series-analysis-teaching-assistant",
+    "title": "Teaching",
+    "section": "Time Series Analysis (Teaching Assistant)",
+    "text": "Time Series Analysis (Teaching Assistant)\nA graduate-level introduction to statistical and computational methods for time-series data.\nThis course covers classical and modern methods for analyzing temporal data, including autoregressive models, spectral methods, forecasting techniques, and practical applications in environmental and ecological sciences.\nI assist with tutorials, code demonstrations, and student projects, with a focus on Python workflows and hands-on analysis.\n👉 Course page"
+  },
+  {
+    "objectID": "teaching.html#introduction-to-data-science-teaching-assistant",
+    "href": "teaching.html#introduction-to-data-science-teaching-assistant",
+    "title": "Teaching",
+    "section": "Introduction to Data Science (Teaching Assistant)",
+    "text": "Introduction to Data Science (Teaching Assistant)\nAn applied introduction to programming, statistics, and data analysis for scientists.\nThe course introduces essential tools for data-driven research: Python programming, data manipulation, visualization, basic statistical modeling, and reproducible workflows.\nI support students through exercises, coding sessions, and project development, with emphasis on real-world datasets and effective scientific computing.\n👉 Course materials"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Erez Feuer",
+    "section": "",
+    "text": "Erez Feuer\n\n\n Institute of Environmental Science\n   The Hebrew University of Jerusalem\n\n\n\nContact\n   erez.feuer@mail.huji.ac.il\n     Rehovot Campus, Lubell building, office 39. Map here\nAbout\nI am an environmental scientist studying how climate change shapes the growth, function, and survival of trees and forests. I am interested in how gradual changes and extreme events interact, how their effects accumulate over time, and what they mean for the future of forests. My work combines observations across scales with statistical and mechanistic models to understand these responses.\nView CV (PDF)\nShort Bio\n2022–to date: PhD, Institute of Environmental Science, The Hebrew University of Jerusalem\n2022: MSc in Plant Science, The Hebrew University of Jerusalem — summa cum laude\n2020: BSc in Plant Science, The Hebrew University of Jerusalem — summa cum laude\n2017: BFA in Jazz Performance, The New School of Jazz and Contemporary Music, NYC — with honors\n\nOutside of research, I’m a trumpet player and longtime jazz musician. I grow Nepenthes (carnivorous plants) in a smart, self-built greenhouse, and I enjoy building and experimenting with microcontrollers, embedded electronics, and IoT systems.\nSeeking postdoc opportunities beginning fall 2027. I welcome conversations about potential projects and collaborations."
+  },
+  {
+    "objectID": "collaborations.html",
+    "href": "collaborations.html",
+    "title": "Collaborations",
+    "section": "",
+    "text": "My work sits at the intersection of ecology, climate science, data analysis, and environmental sensing.\nI enjoy working with interdisciplinary teams and contributing analytical, modeling, and instrumentation expertise to shared research goals."
+  },
+  {
+    "objectID": "collaborations.html#urban-trees-ecophysiology-network-uten",
+    "href": "collaborations.html#urban-trees-ecophysiology-network-uten",
+    "title": "Collaborations",
+    "section": "Urban Trees Ecophysiology Network (UTEN)",
+    "text": "Urban Trees Ecophysiology Network (UTEN)\nThe Urban Trees Ecophysiology Network is a global effort to monitor how trees in cities respond to heatwaves, drought, and atmospheric change.\nThe network brings together researchers across disciplines to deploy sensors, share data, and better understand how trees function in rapidly warming urban environments.\n\nMy role\nI contribute to UTEN by developing custom IoT sensing systems that collect and transmit high-resolution physiological and climatic data from trees around the world.\nThe device I designed — nicknamed the Trumpet — is a low-power, field-ready data-logging and communication system used at multiple UTEN sites.\nIt enables easy integration of dendrometers, microclimate sensors, and environmental probes, and streams data to the cloud for real-time monitoring and analysis.\n👉 Read about the Trumpet device\n👉 Learn more about UTEN"
+  },
+  {
+    "objectID": "collaborations.html#other-research-connections",
+    "href": "collaborations.html#other-research-connections",
+    "title": "Collaborations",
+    "section": "Other Research Connections",
+    "text": "Other Research Connections\nMuch of my work involves shared datasets, instrumentation challenges, and cross-disciplinary questions. I collaborate when projects intersect with my focus on environmental sensing, climate extremes, and ecological time-series analysis, and I’m always open to new partnerships that fit this direction."
+  },
+  {
+    "objectID": "readme.html",
+    "href": "readme.html",
+    "title": "Erez Feuer",
+    "section": "",
+    "text": "hello"
+  },
+  {
+    "objectID": "music.html",
+    "href": "music.html",
+    "title": "Music",
+    "section": "",
+    "text": "I’ve been playing trumpet since I was young, and music has always been a central part of my life. Before shifting toward science, I trained as a professional musician and completed a BFA in Jazz Performance at The New School in New York. I still play regularly, and the mindset of a jazz musician—curiosity, playfulness, and improvisation—continues to guide my work. Keep swinging."
+  },
+  {
+    "objectID": "music.html#selected-recordings",
+    "href": "music.html#selected-recordings",
+    "title": "Music",
+    "section": "Selected recordings",
+    "text": "Selected recordings"
+  },
+  {
     "objectID": "nepenthes.html",
     "href": "nepenthes.html",
     "title": "Nepenthes",
@@ -46,14 +123,14 @@
     "href": "research.html#drought-history-and-tree-survival",
     "title": "Research",
     "section": "Drought history and tree survival",
-    "text": "Drought history and tree survival\nDrought can damage a tree’s water-transport system and deplete the carbon available for maintenance and rebuilding, potentially leaving it more vulnerable to the next drought. But drought can also reduce its canopy, lowering water demand and potentially making it more tolerant of a subsequent drought—even compared with an otherwise identical tree that had not experienced the first event. Whether the legacy is harmful or protective depends on how these effects interact and change over time.\nI am using dynamical systems to study this balance in a minimal model linking carbon availability, hydraulic function, and canopy. These components respond and recover at different rates, so the interval between droughts changes the physiological state on which the next event acts. The project asks when a previous drought leaves a tree more vulnerable, when it creates a protective advantage, and how that advantage can emerge or disappear between events."
+    "text": "Drought history and tree survival\nWhen a tree meets a second drought, does the first one leave it weaker or better prepared? Drought can damage a tree’s water-transport system and drain its carbon reserves, but it can also leave the tree leaner, with a smaller canopy that uses less water. I study when a past drought makes a forest more vulnerable to the next one, and when it makes it more resilient.\nI start with a minimal dynamical model that captures the heart of the problem: a few interacting parts of the tree, each recovering at its own pace. Its simplicity reveals the structure behind drought legacies, showing which ingredients are needed for a past drought to harm or to protect, and turns these into testable hypotheses. I then ask whether the process-based vegetation models widely used to project the future of forests can reproduce these phenomena. Each model rests on different assumptions about how trees work; by running them through a range of drought scenarios, climates and biomes, I can see which assumptions allow a forest to carry a memory of drought, and where a model’s structure rules it out. Evidence that past droughts shape how forests respond to the next one is growing, and as droughts become more frequent, these legacies are likely to matter more. My aim is to understand which models can capture them, and why."
   },
   {
     "objectID": "research.html#where-the-tree-ring-record-can-speak-for-a-changing-climate",
     "href": "research.html#where-the-tree-ring-record-can-speak-for-a-changing-climate",
     "title": "Research",
     "section": "Where the tree-ring record can speak for a changing climate",
-    "text": "Where the tree-ring record can speak for a changing climate\nThe International Tree-Ring Data Bank is the largest archive of tree-ring records on Earth and a major resource for dendroclimatology. But its sites were assembled for many purposes, often to capture strong climate signals rather than to represent the full range of climates occupied by forests. This project quantifies how well the archive samples that multidimensional climate space, where coverage is dense or sparse, and how that coverage changes as the climate warms.\nThree questions sit at its core:\n\nClimatic representation: how well does the tree-ring network represent the climates occupied by forests globally? I compare the distribution of tree-ring sites with global forest cover in multidimensional climate space, identifying where that space is well sampled and where important gaps remain.\nSpace-for-time substitution: a common assumption in climate-change ecology is that spatial climate gradients can inform responses to change through time. I examine where the existing network provides suitable climatic analogs for this approach, and where that assumption becomes less well supported.\nNovel climates: as climate change shifts forests toward new combinations of conditions, some may move beyond the climate space represented in the existing record. Mapping these emerging gaps shows where inference becomes more uncertain and where additional sampling could be most valuable."
+    "text": "Where the tree-ring record can speak for a changing climate\nThe International Tree-Ring Data Bank is the largest archive of tree-ring records and a cornerstone for understanding how forests respond to climate. It is increasingly used to infer how tree species grow across their ranges and how they will respond to future climates. But the archive was not built for this purpose: researchers often choose trees whose growth is most limited by climate, so the records of a species may cover only part of the climates in which it actually grows.\nSpecies by species, I ask how well the archive covers the climate space each tree species occupies, today and as the climate changes. Tree-ring sites tend to sit in the colder part of a species’ climate, but not the drier part, closer to the climate of the past than to the present, and the warmer climates that forests are now moving into are the least sampled. This shows where the tree-ring record can speak with confidence for a changing climate, where it is stretched beyond its experience, and where new samples would help most."
   },
   {
     "objectID": "research.html#revealing-whole-tree-dynamics-through-time-lapse-video",
@@ -82,82 +159,5 @@
     "title": "Publications",
     "section": "Published",
     "text": "Published\n\nErez Feuer, Yakir Preisler, Eyal Rotenberg, Dan Yakir, Yair Mau\nTree Growth, Contraction and Recovery: Disentangling Soil and Atmospheric Drought Effects\nPlant, Cell & Environment, 2025    PDF\nGil Zimran, Michal Shpilman, Eve Hobson, Yasuko Kamisugi, Amichai Baichman-Kass, Hong Zhang, Rafa Ruiz-Partida, María R. González-Bermúdez, Matan Azar, Erez Feuer, and others\nAbscisic acid receptors functionally converge across 500 million years of land plant evolution\nCurrent Biology, 2025\nMarylou Mantova, Daniel M. Johnson, Jonathan Antebi, Sara Beery, Meghan Blumstein, Ron Cohen, Felipe Defavari, Xue Feng, Erez Feuer, Jess Gersony, William M. Hammond, and others\nMonitoring Urban Trees Across the World: Report from the Urban Trees Ecophysiology Network (UTEN) Inaugural Workshop\nNew Phytologist, 2024\nErez Feuer, Gil Zimran, Michal Shpilman, Assaf Mosquna\nA Modified Yeast Two-Hybrid Platform Enables Dynamic Control of Expression Intensities to Unmask Properties of Protein-Protein Interactions\nACS Synthetic Biology, 2022\nGil Zimran, Erez Feuer, Oded Pri-Tal, Michal Shpilman, Assaf Mosquna\nDirected Evolution of Herbicide Biosensors in a Fluorescence-Activated Cell-Sorting-Compatible Yeast Two-Hybrid Platform\nACS Synthetic Biology, 2022"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Erez Feuer",
-    "section": "",
-    "text": "Erez Feuer\n\n\n Institute of Environmental Science\n   The Hebrew University of Jerusalem\n\n\n\nContact\n   erez.feuer@mail.huji.ac.il\n     Rehovot Campus, Lubell building, office 39. Map here\nAbout\nI am an environmental scientist studying how climate change shapes the growth, function, and survival of trees and forests. I am interested in how gradual changes and extreme events interact, how their effects accumulate over time, and what they mean for the future of forests. My work combines observations across scales with statistical and mechanistic models to understand these responses.\nView CV (PDF)\nShort Bio\n2022–to date: PhD, Institute of Environmental Science, The Hebrew University of Jerusalem\n2022: MSc in Plant Science, The Hebrew University of Jerusalem — summa cum laude\n2020: BSc in Plant Science, The Hebrew University of Jerusalem — summa cum laude\n2017: BFA in Jazz Performance, The New School of Jazz and Contemporary Music, NYC — with honors\n\nOutside of research, I’m a trumpet player and longtime jazz musician. I grow Nepenthes (carnivorous plants) in a smart, self-built greenhouse, and I enjoy building and experimenting with microcontrollers, embedded electronics, and IoT systems.\nSeeking postdoc opportunities beginning fall 2027. I welcome conversations about potential projects and collaborations."
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "I teach and assist in courses that combine environmental science, data analysis, and hands-on engineering.\nBelow are some of the classes I lead or support at the Hebrew University."
-  },
-  {
-    "objectID": "teaching.html#agrotech-lab-lecturer",
-    "href": "teaching.html#agrotech-lab-lecturer",
-    "title": "Teaching",
-    "section": "Agrotech Lab (Lecturer)",
-    "text": "Agrotech Lab (Lecturer)\nA project-based course on IoT and embedded systems in agriculture.\nAgrotech Lab guides students through designing, building, and deploying real-world sensing systems for environmental and agricultural applications.\nStudents work with microcontrollers, wireless communication, sensors, and embedded programming to create functional prototypes that solve practical field challenges.\nThe course emphasizes problem-solving, rapid prototyping, teamwork, and data-driven decision-making.\n👉 Course website"
-  },
-  {
-    "objectID": "teaching.html#time-series-analysis-teaching-assistant",
-    "href": "teaching.html#time-series-analysis-teaching-assistant",
-    "title": "Teaching",
-    "section": "Time Series Analysis (Teaching Assistant)",
-    "text": "Time Series Analysis (Teaching Assistant)\nA graduate-level introduction to statistical and computational methods for time-series data.\nThis course covers classical and modern methods for analyzing temporal data, including autoregressive models, spectral methods, forecasting techniques, and practical applications in environmental and ecological sciences.\nI assist with tutorials, code demonstrations, and student projects, with a focus on Python workflows and hands-on analysis.\n👉 Course page"
-  },
-  {
-    "objectID": "teaching.html#introduction-to-data-science-teaching-assistant",
-    "href": "teaching.html#introduction-to-data-science-teaching-assistant",
-    "title": "Teaching",
-    "section": "Introduction to Data Science (Teaching Assistant)",
-    "text": "Introduction to Data Science (Teaching Assistant)\nAn applied introduction to programming, statistics, and data analysis for scientists.\nThe course introduces essential tools for data-driven research: Python programming, data manipulation, visualization, basic statistical modeling, and reproducible workflows.\nI support students through exercises, coding sessions, and project development, with emphasis on real-world datasets and effective scientific computing.\n👉 Course materials"
-  },
-  {
-    "objectID": "collaborations.html",
-    "href": "collaborations.html",
-    "title": "Collaborations",
-    "section": "",
-    "text": "My work sits at the intersection of ecology, climate science, data analysis, and environmental sensing.\nI enjoy working with interdisciplinary teams and contributing analytical, modeling, and instrumentation expertise to shared research goals."
-  },
-  {
-    "objectID": "collaborations.html#urban-trees-ecophysiology-network-uten",
-    "href": "collaborations.html#urban-trees-ecophysiology-network-uten",
-    "title": "Collaborations",
-    "section": "Urban Trees Ecophysiology Network (UTEN)",
-    "text": "Urban Trees Ecophysiology Network (UTEN)\nThe Urban Trees Ecophysiology Network is a global effort to monitor how trees in cities respond to heatwaves, drought, and atmospheric change.\nThe network brings together researchers across disciplines to deploy sensors, share data, and better understand how trees function in rapidly warming urban environments.\n\nMy role\nI contribute to UTEN by developing custom IoT sensing systems that collect and transmit high-resolution physiological and climatic data from trees around the world.\nThe device I designed — nicknamed the Trumpet — is a low-power, field-ready data-logging and communication system used at multiple UTEN sites.\nIt enables easy integration of dendrometers, microclimate sensors, and environmental probes, and streams data to the cloud for real-time monitoring and analysis.\n👉 Read about the Trumpet device\n👉 Learn more about UTEN"
-  },
-  {
-    "objectID": "collaborations.html#other-research-connections",
-    "href": "collaborations.html#other-research-connections",
-    "title": "Collaborations",
-    "section": "Other Research Connections",
-    "text": "Other Research Connections\nMuch of my work involves shared datasets, instrumentation challenges, and cross-disciplinary questions. I collaborate when projects intersect with my focus on environmental sensing, climate extremes, and ecological time-series analysis, and I’m always open to new partnerships that fit this direction."
-  },
-  {
-    "objectID": "readme.html",
-    "href": "readme.html",
-    "title": "Erez Feuer",
-    "section": "",
-    "text": "hello"
-  },
-  {
-    "objectID": "music.html",
-    "href": "music.html",
-    "title": "Music",
-    "section": "",
-    "text": "I’ve been playing trumpet since I was young, and music has always been a central part of my life. Before shifting toward science, I trained as a professional musician and completed a BFA in Jazz Performance at The New School in New York. I still play regularly, and the mindset of a jazz musician—curiosity, playfulness, and improvisation—continues to guide my work. Keep swinging."
-  },
-  {
-    "objectID": "music.html#selected-recordings",
-    "href": "music.html#selected-recordings",
-    "title": "Music",
-    "section": "Selected recordings",
-    "text": "Selected recordings"
   }
 ]
