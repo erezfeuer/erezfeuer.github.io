@@ -6,7 +6,7 @@ toc: true
 toc-title: "Projects"
 ---
 
-How does a changing climate alter the way trees grow, function, and survive? I study this question across timescales, from gradual shifts in average conditions to droughts, heat extremes, and their persistent effects. My work combines ecological and climate time-series analysis, statistical and machine-learning models, and dynamical-systems approaches, drawing on dendrometer records, flux-tower data, global tree-ring archives, and high-resolution climate datasets.
+How does a changing climate alter the way trees grow, function, and survive? I study this question across timescales, from gradual shifts in average conditions to droughts, heat extremes, and their persistent effects. My work combines ecological and climate time-series analysis, statistical and machine-learning models, dynamical-systems approaches, and process-based vegetation models, drawing on dendrometer records, flux-tower data, global tree-ring archives, and high-resolution climate datasets.
 
 ---
 
